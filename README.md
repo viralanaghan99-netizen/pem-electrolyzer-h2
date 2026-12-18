@@ -5,7 +5,7 @@
 Standalone MATLAB model of a pressurized PEM electrolyzer plant (`4 × 12 MW`, `1,200` cells/stack, `2,500 cm²` active area) supplying `48.40 mol/s` (`174.24 kmol/h`) of steady fresh H₂ make-up to a downstream 3-bed Haber–Bosch synthesis loop.
 
 ## Main files
-* `run_pem_project.m` — Self-contained script (with local helper functions `pem_cell_model`, `find_current_density`, and `get_eta_lhv`) that runs Parts (a)–(c) and opens Figures 1–6.
+* `pem-electrolyzer-h2.m` — Self-contained script (with local helper functions `pem_cell_model`, `find_current_density`, and `get_eta_lhv`) that runs Parts (a)–(c) and opens Figures 1–6.
 * `report.pdf` — Project specification, equations, parameter tables, and result figures.
 
 ## Key results
@@ -20,4 +20,4 @@ Standalone MATLAB model of a pressurized PEM electrolyzer plant (`4 × 12 MW`, `
 
 ## How to run
 1. Open MATLAB (base MATLAB only; no extra toolboxes required).
-2. Set the Current Folder to this repository and run `run_pem_project`.
+2. Set the Current Folder to this repository and run `pem-electrolyzer-h2`.
